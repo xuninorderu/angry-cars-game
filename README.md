@@ -4,12 +4,13 @@ A 2D physics slingshot game where small round angry cars — each with its own f
 
 ## Play
 
-Open `index.html` in any modern browser, or play the GitHub Pages version once published. No build step, no dependencies, works offline after loading.
+Play online: https://xuninorderu.github.io/angry-cars-game/ — or open `index.html` in any modern browser. No build step, no dependencies, works offline after loading.
 
 ## Features
 
 - 6 original car characters with unique abilities: speed dash, split into three, bomb, grow huge, balloon inflate
-- 6 levels with changing scenery (meadow, sunset, desert, snow, beach, night forest) and unlockable slingshots
+- 14 levels in 3 packs: Classic (6), Seasons (spring, monsoon, autumn, winter — with rain/snow/petals/leaves, slippery ice and wet ground) and Space (Moon, Red Planet, Crystal Asteroid, Zero-G Station — low to near-zero gravity)
+- Changing scenery per level, level thumbnails/intro cards, and unlockable slingshot skins
 - Destructible wood, glass, stone and TNT structures with physics
 - Tap or hold anywhere in flight to trigger a car's power
 - Pinch / mouse-wheel zoom and scene pan
