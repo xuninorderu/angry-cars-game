@@ -9,7 +9,7 @@ Play online: https://xuninorderu.github.io/angry-cars-game/ — or open `index.h
 ## Features
 
 - 6 original car characters with unique abilities: speed dash, split into three, bomb, grow huge, balloon inflate
-- 14 levels in 3 packs: Classic (6), Seasons (spring, monsoon, autumn, winter — with rain/snow/petals/leaves, slippery ice and wet ground) and Space (Moon, Red Planet, Crystal Asteroid, Zero-G Station — low to near-zero gravity)
+- 200 levels in 3 packs: Classic (70), Seasons (70, spring/monsoon/autumn/winter with weather) and Space (60, Moon to Zero-G Station, low/zero gravity), with big multi-floor structures
 - Changing scenery per level, level thumbnails/intro cards, and unlockable slingshot skins
 - Destructible wood, glass, stone and TNT structures with physics
 - Tap or hold anywhere in flight to trigger a car's power
